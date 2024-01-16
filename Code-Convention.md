@@ -1,4 +1,4 @@
-## Eslint
+# Eslint
 airbnb 스타일을 적용했습니다. <br>
 자세한 내용은 [https://github.com/tipjs/javascript-style-guide](https://github.com/tipjs/javascript-style-guide) 확인해주세요.
 
